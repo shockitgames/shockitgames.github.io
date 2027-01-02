@@ -2,29 +2,24 @@
 
 Public website files for `shockitgames/shockitgames.github.io`.
 
-The website files cover a studio homepage, privacy-policy pages for
-Bloom & Bow, Ant & Kanji and FactFlip, Ant & Kanji data deletion
-information, and a shared player support page.
+The homepage features Bloom & Bow, Ant & Kanji, FactFlip and Senko Rush. It includes embedded YouTube trailers for Bloom & Bow and Senko Rush.
 
-The supplied website uses no JavaScript, external fonts, or analytics scripts.
-Review this statement if the website implementation changes.
+On 2 January 2027 the site updated its copyright notices and page dates. The policy text, deletion instructions and terms remain unchanged. Their original revision and effective dates are shown separately.
 
 ## Repository files
 
-- `index.html` — studio homepage; the previously supplied version features Bloom & Bow and Ant & Kanji
+- `index.html` — studio homepage and trailers
 - `styles.css` — shared website styling
 - `support.html` — shared player support page
 - `bloom-and-bow-privacy.html` — Bloom & Bow privacy policy
+- `bloom-and-bow-terms.html` — Bloom & Bow terms
+- `bloom-and-bow-deletion.html` — Bloom & Bow data deletion information
 - `bloom-and-bow.svg` — Bloom & Bow artwork
 - `ant-and-kanji-privacy.html` — Ant & Kanji privacy policy
 - `ant-and-kanji-deletion.html` — Ant & Kanji data deletion information
 - `ant-and-kanji-icon.png` — Ant & Kanji artwork
 - `factflip-privacy.html` — FactFlip privacy policy
 - `README.md` — repository documentation
-
-Adding FactFlip's privacy page does not automatically add a FactFlip section
-to the homepage. Update `index.html` separately when adding its game listing,
-artwork and privacy link. Preserve the existing games and any newer edits.
 
 ## Uploading updates
 
